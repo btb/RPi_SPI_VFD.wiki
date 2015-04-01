@@ -1,5 +1,6 @@
 Welcome to the RPi_SPI_VFD wiki!
 
+Sohansaur:
 Hi! 
 I am new to Github and didn't know how to contact you so I'm posting on the wiki in hope of getting your attention.
 I'd like to ask your permission to use your code forked from thisoldgeek to drive my Noritake VFD (CU165ECPB-T2J) from my RPi.
